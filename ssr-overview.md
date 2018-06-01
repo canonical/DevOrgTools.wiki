@@ -52,7 +52,7 @@ Some candidate technologies to consider are listed below.  Implicit in this list
 | Continuous Integration/ Continuous Deployment | Need one of these... |
 | Monitoring | Since this is about learning technology we can choose to do this only if there is a technology we want to explore here.  For example I know we ran into concerns about scaling the time series DB (graphite/whisper), so we might want to try OpenTSDB which is backed by HBase nodes and should be massively scalable.  OpenTracing would be relatively easy to add and fun to help visualize the operation. |
 | Databases | Any relational DB would be an easy choice, but probably not useful for searching.  We could use a NoSQL DB like Mongo or Cassandra, which might be enough to support simple searches, or we could look at Elastic as either a supplemental store or the canonical persistence mechanism. |
-
+| Web UI | React or Polymer or ? |
 
 
 
