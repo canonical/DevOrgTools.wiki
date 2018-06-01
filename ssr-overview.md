@@ -58,13 +58,17 @@ Some candidate technologies to consider are listed below.  Implicit in this list
 
 Note: this design section is just a collection of ideas to help describe the functionality and to list some possible implementation approaches. 
 
-## Relational DB Design
+## DB Design
 
 If this is implemented using a relational DB backing store then the logical DB model could look something like this:
 
 ![](https://github.com/canonical/DevOrgTools/blob/master/design/QuickDBD-SimpleStatusTracking.png?raw=true)
 
 
+###TO-DO: 
+
+1. What would a non-relational data model look like???
+2. Logical architecture model?
 
  
 
