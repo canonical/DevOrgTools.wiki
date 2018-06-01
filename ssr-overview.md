@@ -62,7 +62,7 @@ Note: this design section is just a collection of ideas to help describe the fun
 
 If this is implemented using a relational DB backing store then the logical DB model could look something like this:
 
-
+![](https://github.com/canonical/DevOrgTools/blob/master/design/QuickDBD-SimpleStatusTracking.png?raw=true)
 
 
 
