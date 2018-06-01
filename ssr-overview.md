@@ -54,6 +54,15 @@ Some candidate technologies to consider are listed below.  Implicit in this list
 | Databases | Any relational DB would be an easy choice, but probably not useful for searching.  We could use a NoSQL DB like Mongo or Cassandra, which might be enough to support simple searches, or we could look at Elastic as either a supplemental store or the canonical persistence mechanism. |
 | Web UI | React or Polymer or ? |
 
+# Design
+
+Note: this design section is just a collection of ideas to help describe the functionality and to list some possible implementation approaches. 
+
+## Relational DB Design
+
+If this is implemented using a relational DB backing store then the logical DB model could look something like this:
+
+
 
 
 
