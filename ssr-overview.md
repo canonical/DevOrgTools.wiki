@@ -91,6 +91,10 @@ The data queries we need to be able to support are:
 * All status details with a specific tag
 * Full text search?
 
+This diagram is an **incomplete** data model.  It should support user log in, finding the manager for a user, finding users for a manager, and finding all or the most recent status reports for a user.  Finding reports for a team and tag support are not done yet.
+
+![](https://github.com/canonical/DevOrgTools/blob/master/design/hbasemodelv1.png?raw=true)
+
 
 
 ###TO-DO: 
