@@ -64,6 +64,34 @@ If this is implemented using a relational DB backing store then the logical DB m
 
 ![](https://github.com/canonical/DevOrgTools/blob/master/design/QuickDBD-SimpleStatusTracking.png?raw=true)
 
+## No-SQL Design
+
+Since we're interested in using a No-SQL database the design for the DB will be different.  We're considering HBase and Mongo.  Based on reading about HBase, we need to drive the design by how we intend to retrieve the data rather than thinking about Entities, Relationships and Attributes as with a relational model.  
+
+To recap, the data our system will manage has the following characteristics:
+
+* Individuals submit status reports
+* status reports consist of exec summary, completed items, in progress items, planned items and blocked items
+* Items in a status report can have tags (tags can have a description and a link)
+* Individuals have one manager at most
+* Assume that people are grouped into teams, which are only identified by a having manager
+
+The data queries we need to be able to support are:
+
+**User Data**
+* User login requires fetching matching user record to validate pwd
+* Retrieve all users that belong to one team 
+
+**Status Report Data**
+* Current update for one person, a team or everyone
+* Who hasn't submitted a report for the current period, perhaps by team (manager)
+* All updates for one person, one team, or everyone - most recent first
+* Current planning items for a person, a team, everyone
+* Current blockers items for a person, a team, everyone
+* All status details with a specific tag
+* Full text search?
+
+
 
 ###TO-DO: 
 
